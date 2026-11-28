@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samer-labs.netlify.app/sitemap.xml
